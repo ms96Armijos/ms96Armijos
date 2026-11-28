@@ -17,18 +17,9 @@
 Programming Languages that I used a the large of the time in personal projects and my studies. :books:
 <p align="center" >
  <img src="https://damiandeluca.com.ar/wp-content/uploads/2018/04/angular.png" alt="Angular" width="60">  
- <img src="https://ih1.redbubble.net/image.1637717834.1604/aps,504x498,small,transparent-pad,600x600,f8f8f8.u1.jpg" alt="Expressjs" width="60">  
- <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" alt="jQuery" width="60">  
- <img src="https://iconape.com/wp-content/png_logo_vector/typescript.png" alt="Ts" width="60">   
+ <img src="https://ih1.redbubble.net/image.1637717834.1604/aps,504x498,small,transparent-pad,600x600,f8f8f8.u1.jpg" alt="Expressjs" width="60">   
  <img src="https://www.kindpng.com/picc/m/355-3557482_flutter-logo-png-transparent-png.png" alt="Flutter" width="60">  
- <img src="https://blog.pleets.org/img/articles/dart-icon.png" alt="Dart" width="60">    
- <img src="https://cdn-icons-png.flaticon.com/512/1216/1216733.png" alt="html" width="60">  
- <img src="https://victorroblesweb.es/wp-content/uploads/2016/11/mongodb.png" alt="Mongodb" width="60">  
- <img src="https://w7.pngwing.com/pngs/241/797/png-transparent-cascading-style-sheets-css3-javascript-logo-world-wide-web-blue-angle-text-thumbnail.png" alt="css3" width="60">    
- <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Git-logo.svg/1280px-Git-logo.svg.png" alt="Git" width="60">  
- <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" alt="GitHub" width="60">   
- <img src="https://brandslogos.com/wp-content/uploads/thumbs/firebase-logo-vector.svg" alt="Firebase" width="60"> 
- <img src="https://trackingtime.co/wp-content/themes/trackingtime-v4/img/temp/logos/trello.png" alt="Trello" width="60"> 
+ <img src="https://victorroblesweb.es/wp-content/uploads/2016/11/mongodb.png" alt="Mongodb" width="60">   
 </p>
  
 
